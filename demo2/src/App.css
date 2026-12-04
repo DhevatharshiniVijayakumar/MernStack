@@ -1,0 +1,43 @@
+.courses {
+  padding: 50px;
+  text-align: center;
+}
+
+.courses h2 {
+  margin-bottom: 30px;
+}
+
+.course-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.course-card {
+  width: 280px;
+  padding: 30px;
+  background-color: #f1f1f1;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.course-card h3 {
+  margin-bottom: 15px;
+}
+
+.course-card p {
+  margin-bottom: 15px;
+}
+
+.course-card h4 {
+  margin-bottom: 20px;
+}
+
+.course-card button {
+  padding: 10px 20px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

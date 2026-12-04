@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Hackathon Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="form-card">
+            <h1>Hackathon 2026</h1>
+            <p>Register for the Technical Club Hackathon</p>
+            <h3>15th December</h3>
+
+            <form>
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname"
+                               placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">College Email ID</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="example@sece.ac.in"
+                               pattern="[a-zA-Z0-9._%+-]+@sece\.ac\.in"
+                               title="Enter your college email ending with @sece.ac.in"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rollno">Roll Number</label>
+                        <input type="text" id="rollno" name="rollno"
+                               placeholder="Enter your roll number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Department</label>
+                        <select id="department" name="department">
+                            <option value="">Select Department</option>
+                            <option>CSE</option>
+                            <option>AIML</option>
+                            <option>IT</option>
+                            <option>ECE</option>
+                            <option>Mech</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>T-shirt Size</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="size" value="S"> S</label>
+                            <label><input type="radio" name="size" value="M"> M</label>
+                            <label><input type="radio" name="size" value="L"> L</label>
+                            <label><input type="radio" name="size" value="XL"> XL</label>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button type="submit">Register</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
